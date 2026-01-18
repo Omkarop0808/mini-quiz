@@ -1,0 +1,488 @@
+{
+  "courses": [
+    {
+      "id": "course-001",
+      "title": "JavaScript Fundamentals",
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "title": "Variables & Data Types"
+        },
+        {
+          "id": "lesson-2",
+          "title": "Functions & Scope"
+        },
+        {
+          "id": "lesson-3",
+          "title": "Async/Await"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "quiz-1",
+          "questions": [
+            {
+              "id": "q1",
+              "text": "What is the correct way to declare a variable in modern JavaScript?",
+              "options": [
+                {
+                  "text": "var x = 5;",
+                  "isCorrect": false
+                },
+                {
+                  "text": "const x = 5;",
+                  "isCorrect": true
+                },
+                {
+                  "text": "variable x = 5;",
+                  "isCorrect": false
+                },
+                {
+                  "text": "x := 5;",
+                  "isCorrect": false
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "text": "Which of these is a primitive data type?",
+              "options": [
+                {
+                  "text": "Object",
+                  "isCorrect": false
+                },
+                {
+                  "text": "Array",
+                  "isCorrect": false
+                },
+                {
+                  "text": "String",
+                  "isCorrect": true
+                },
+                {
+                  "text": "Function",
+                  "isCorrect": false
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "text": "What does 'let' provide that 'var' does not?",
+              "options": [
+                {
+                  "text": "Block scope",
+                  "isCorrect": true
+                },
+                {
+                  "text": "Function scope",
+                  "isCorrect": false
+                },
+                {
+                  "text": "Global scope",
+                  "isCorrect": false
+                },
+                {
+                  "text": "Module scope",
+                  "isCorrect": false
+                }
+              ]
+            },
+            {
+              "id": "q4",
+              "text": "How do you properly use async/await?",
+              "options": [
+                {
+                  "text": "await fetchData();",
+                  "isCorrect": false
+                },
+                {
+                  "text": "async function fn() { await fetchData(); }",
+                  "isCorrect": true
+                },
+                {
+                  "text": "async await fetchData();",
+                  "isCorrect": false
+                },
+                {
+                  "text": "await async fetchData();",
+                  "isCorrect": false
+                }
+              ]
+            },
+            {
+              "id": "q5",
+              "text": "What is the output of typeof []?",
+              "options": [
+                {
+                  "text": "array",
+                  "isCorrect": false
+                },
+                {
+                  "text": "object",
+                  "isCorrect": true
+                },
+                {
+                  "text": "list",
+                  "isCorrect": false
+                },
+                {
+                  "text": "undefined",
+                  "isCorrect": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "id-1768701981266-ea0k5gnnj",
+      "title": "React Basics",
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "title": "Components"
+        },
+        {
+          "id": "lesson-2",
+          "title": "Props and State"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "quiz-1",
+          "questions": [
+            {
+              "id": "q1",
+              "text": "What is JSX?",
+              "options": [
+                {
+                  "text": "JavaScript XML",
+                  "isCorrect": true
+                },
+                {
+                  "text": "Java Extension",
+                  "isCorrect": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-01-18T02:06:21.266Z"
+    }
+  ],
+  "userProgress": [
+    {
+      "id": "id-1768702028108-ybh1rhd4r",
+      "userId": "user-1768702028097",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T02:07:08.108Z",
+      "updatedAt": "2026-01-18T02:07:08.108Z"
+    },
+    {
+      "id": "id-1768702222382-aqjx7jdty",
+      "userId": "user-123",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1",
+        "lesson-2"
+      ],
+      "createdAt": "2026-01-18T02:10:22.382Z",
+      "updatedAt": "2026-01-18T02:18:47.657Z"
+    },
+    {
+      "id": "id-1768709202467-uxgv2dudf",
+      "userId": "user-1768709202444",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:06:42.468Z",
+      "updatedAt": "2026-01-18T04:06:42.468Z"
+    },
+    {
+      "id": "id-1768709207889-4baubch8k",
+      "userId": "user-1768709207882",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:06:47.890Z",
+      "updatedAt": "2026-01-18T04:06:47.890Z"
+    },
+    {
+      "id": "id-1768709211859-p7ntuiaxm",
+      "userId": "user-1768709211856",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:06:51.859Z",
+      "updatedAt": "2026-01-18T04:06:51.859Z"
+    },
+    {
+      "id": "id-1768709573612-za9v2acdc",
+      "userId": "user-1768709573604",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:12:53.612Z",
+      "updatedAt": "2026-01-18T04:12:53.612Z"
+    },
+    {
+      "id": "id-1768709577045-xtsm8a7fw",
+      "userId": "user-1768709577041",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:12:57.046Z",
+      "updatedAt": "2026-01-18T04:12:57.046Z"
+    },
+    {
+      "id": "id-1768709593731-gddvtj13s",
+      "userId": "user-1768709593726",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:13:13.731Z",
+      "updatedAt": "2026-01-18T04:13:13.731Z"
+    },
+    {
+      "id": "id-1768709873826-ecmxk63p0",
+      "userId": "user-1768709873820",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:17:53.826Z",
+      "updatedAt": "2026-01-18T04:17:53.826Z"
+    },
+    {
+      "id": "id-1768709877554-j28blmj1l",
+      "userId": "user-1768709877551",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:17:57.554Z",
+      "updatedAt": "2026-01-18T04:17:57.554Z"
+    },
+    {
+      "id": "id-1768709891806-rx9f90904",
+      "userId": "user-1768709891797",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:18:11.806Z",
+      "updatedAt": "2026-01-18T04:18:11.806Z"
+    },
+    {
+      "id": "id-1768709918694-yszj2hquc",
+      "userId": "user-1768709918686",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:18:38.694Z",
+      "updatedAt": "2026-01-18T04:18:38.694Z"
+    },
+    {
+      "id": "id-1768709922503-yxs0or4mb",
+      "userId": "user-1768709922494",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:18:42.503Z",
+      "updatedAt": "2026-01-18T04:18:42.503Z"
+    },
+    {
+      "id": "id-1768709973625-klyzvunuy",
+      "userId": "user-1768709973615",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:19:33.626Z",
+      "updatedAt": "2026-01-18T04:19:33.626Z"
+    },
+    {
+      "id": "id-1768709977570-devzakd7z",
+      "userId": "user-1768709977565",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:19:37.570Z",
+      "updatedAt": "2026-01-18T04:19:37.570Z"
+    },
+    {
+      "id": "id-1768710170513-ojxucw0pm",
+      "userId": "user-1768710170505",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:22:50.513Z",
+      "updatedAt": "2026-01-18T04:22:50.513Z"
+    },
+    {
+      "id": "id-1768710237049-3wopttt6t",
+      "userId": "user-1768710237040",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:23:57.049Z",
+      "updatedAt": "2026-01-18T04:23:57.049Z"
+    },
+    {
+      "id": "id-1768710249211-41pbplzhv",
+      "userId": "user-1768710249201",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:24:09.211Z",
+      "updatedAt": "2026-01-18T04:24:09.211Z"
+    },
+    {
+      "id": "id-1768710343010-9i00yrkya",
+      "userId": "user-1768710343001",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:25:43.010Z",
+      "updatedAt": "2026-01-18T04:25:43.010Z"
+    },
+    {
+      "id": "id-1768710349651-6znycppnd",
+      "userId": "user-1768710349619",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:25:49.651Z",
+      "updatedAt": "2026-01-18T04:25:49.651Z"
+    },
+    {
+      "id": "id-1768710815071-u0w4whp8s",
+      "userId": "user-1768710815062",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:33:35.071Z",
+      "updatedAt": "2026-01-18T04:33:35.071Z"
+    },
+    {
+      "id": "id-1768710820001-atcfg5tjc",
+      "userId": "user-1768710819990",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:33:40.001Z",
+      "updatedAt": "2026-01-18T04:33:40.001Z"
+    },
+    {
+      "id": "id-1768710824096-cw1hnkffd",
+      "userId": "user-1768710824086",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:33:44.096Z",
+      "updatedAt": "2026-01-18T04:33:44.096Z"
+    },
+    {
+      "id": "id-1768710827719-kdy44z19v",
+      "userId": "user-1768710827715",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:33:47.719Z",
+      "updatedAt": "2026-01-18T04:33:47.719Z"
+    },
+    {
+      "id": "id-1768711221390-2zb7u1202",
+      "userId": "user-1768711221383",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:40:21.390Z",
+      "updatedAt": "2026-01-18T04:40:21.390Z"
+    },
+    {
+      "id": "id-1768711405156-sqb2xn6dn",
+      "userId": "user-1768711405117",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:43:25.156Z",
+      "updatedAt": "2026-01-18T04:43:25.156Z"
+    },
+    {
+      "id": "id-1768711572018-0qrop8o1t",
+      "userId": "user-1768711572008",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:46:12.018Z",
+      "updatedAt": "2026-01-18T04:46:12.018Z"
+    },
+    {
+      "id": "id-1768711607336-8lujpdx8y",
+      "userId": "user-1768711607297",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:46:47.336Z",
+      "updatedAt": "2026-01-18T04:46:47.336Z"
+    },
+    {
+      "id": "id-1768711679096-6h3fc7u16",
+      "userId": "user-1768711679090",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:47:59.096Z",
+      "updatedAt": "2026-01-18T04:47:59.096Z"
+    },
+    {
+      "id": "id-1768711797030-1gakuxnde",
+      "userId": "user-1768711797018",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:49:57.030Z",
+      "updatedAt": "2026-01-18T04:49:57.030Z"
+    },
+    {
+      "id": "id-1768711829913-1eh60osvy",
+      "userId": "user-1768711829900",
+      "courseId": "course-001",
+      "completedLessons": [
+        "lesson-1"
+      ],
+      "createdAt": "2026-01-18T04:50:29.913Z",
+      "updatedAt": "2026-01-18T04:50:29.913Z"
+    }
+  ]
+}

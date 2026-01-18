@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Quiz Application</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Welcome Screen -->
+    <section id="welcomeScreen" class="welcome-screen">
+      <div class="welcome-content">
+        <div class="welcome-icon">🧠</div>
+        <h1 class="welcome-title">Quick Quiz</h1>
+        <p class="welcome-subtitle">Test your JavaScript knowledge</p>
+        <div class="welcome-buttons">
+          <button id="playBtn" class="btn btn-play" aria-label="Start Quiz">
+            <span class="play-icon">▶</span> Play
+          </button>
+          <button
+            id="highScoreBtn"
+            class="btn btn-secondary"
+            aria-label="View High Scores"
+          >
+            🏆 High Scores
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- High Scores Screen -->
+    <section id="highScoresScreen" class="highscores-screen hidden">
+      <div class="highscores-container">
+        <h2>🏆 High Scores</h2>
+        <div id="highScoresList" class="highscores-list">
+          <!-- Scores rendered by JS -->
+        </div>
+        <button id="backToWelcomeBtn" class="btn btn-secondary">← Back</button>
+      </div>
+    </section>
+
+    <!-- Quiz Screen -->
+    <section id="quizScreen" class="quiz-screen hidden">
+      <main class="container" role="main">
+        <header class="quiz-header">
+          <h1>JavaScript Quiz</h1>
+          <!-- Header row with question counter and score -->
+          <div class="header-row">
+            <span id="questionCounter" class="question-counter"
+              >Question 1/5</span
+            >
+            <div class="score-display">
+              <div class="score-label">Score</div>
+              <div id="scoreValue" class="score-value">0</div>
+            </div>
+          </div>
+          <!-- Progress bar -->
+          <div class="progress-section" aria-label="Quiz progress">
+            <div class="progress-info">
+              <span id="progressPercentage">0%</span>
+            </div>
+            <div
+              class="progress-bar"
+              role="progressbar"
+              aria-valuenow="0"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-label="Quiz completion progress"
+            >
+              <div id="progressBar" class="progress-fill"></div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Quiz content -->
+        <section class="quiz-container" aria-live="polite">
+          <div id="quizContent">
+            <!-- Questions rendered by JS -->
+          </div>
+          <div class="nav-buttons">
+            <button
+              id="prevBtn"
+              type="button"
+              class="btn btn-secondary"
+              aria-label="Previous question"
+            >
+              ← Back
+            </button>
+            <button
+              id="nextBtn"
+              type="button"
+              class="btn btn-primary"
+              aria-label="Next question"
+            >
+              Next →
+            </button>
+          </div>
+        </section>
+
+        <!-- Results -->
+        <section
+          id="resultsContainer"
+          class="results-container hidden"
+          aria-live="polite"
+        >
+          <h2>Quiz Complete!</h2>
+          <div class="score-circle">
+            <span id="scoreText">0%</span>
+          </div>
+          <p id="resultsMessage" class="results-message"></p>
+          <div id="resultsDetails" class="results-details"></div>
+          <div class="results-buttons">
+            <button
+              id="restartBtn"
+              type="button"
+              class="btn btn-primary"
+              aria-label="Play again"
+            >
+              Play Again
+            </button>
+            <button
+              id="homeBtn"
+              type="button"
+              class="btn btn-secondary"
+              aria-label="Go to home"
+            >
+              🏠 Home
+            </button>
+          </div>
+        </section>
+      </main>
+    </section>
+
+    <!-- Load localStorage first, then app -->
+    <script src="localStorage.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
